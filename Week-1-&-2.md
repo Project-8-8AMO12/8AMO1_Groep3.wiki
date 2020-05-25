@@ -15,5 +15,6 @@ Alles ging wel goed, hebben hebben geen cursus gebruikt omdat we daar geen tijd 
 Gedaan door: Sander [Kies als groep een desktop app die jullie willen gebruiken (github desktop). Vermeld hier welke je gekozen hebben en waarom: omdat we alleen met github desktop vorig jaar hebben gewerkt]
 
 ## Laravel Repo
-Gedaan door: [Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]Zie document: Project 8 Backend 01 Oriëntatie
+Gedaan door: Sander [Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]Zie document: Project 8 Backend 01 Oriëntatie
 
+De laravel applicatie is aangemaakt door mij, en het werkt perfect.
