@@ -1,9 +1,15 @@
-# Naam1
+# ## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Antwoord:
 
 **Wat ga je vandaag doen?**
 
+Antwoord:
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Antwoord:
 
 
 # Naam2 
