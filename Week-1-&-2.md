@@ -7,15 +7,13 @@ Gedaan door: [In Github kun je Kanban boards aanmaken, een soort Trello Boards. 
 Gedaan door: Eloy[Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
 
 ## Evaluatie Oefen-repository aanmaken
-Gedaan door: Sander [Evalueer dan als groep hoe het gegaan is. Wat ging goed en wat niet? Hoe hebben jullie problemen opgelost? Welke afspraken hebben jullie gemaakt? Welke desktop app hebben jullie gekozen en waarom? Hoe is jullie kennis van github? Hebben jullie LinkedinLearning cursus gebruikt (https://www.linkedin.com/learning/learning-github) ? Waarom wel of niet?]
-
-Alles ging wel goed, hebben hebben geen cursus gebruikt omdat we daar geen tijd voor hebben gehad.
+Gedaan door: Sander
+Alles ging wel goed, hebben hebben geen cursus gebruikt omdat we daar geen tijd voor hebben gehad. We hebben wel het project op private gezet i.v.m personen die er misschien bij kunnen.
 
 ## Desktop App
 Gedaan door: Sander 
 Github desktop: omdat we alleen met github desktop vorig jaar hebben gewerkt
 
 ## Laravel Repo
-Gedaan door: Sander [Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]Zie document: Project 8 Backend 01 Oriëntatie
-
+Gedaan door: Sander
 De laravel applicatie is aangemaakt door mij, en het werkt perfect.
