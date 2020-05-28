@@ -1,7 +1,7 @@
 Zie document: Project 8 Backend 01 Oriëntatie
 
 # **Takenlijst**
-Gedaan door: [In Github kun je Kanban boards aanmaken, een soort Trello Boards. Je vindt dit bovenaan in het menu onder Projects. Er is een board aangemaakt met als naam Takenlijst. Zet hierin de takenlijst die je vorige week gemaakt hebt. Iedere taak moet kort zijn (binnen een paar uur te realiseren) en gekoppeld worden aan 1 persoon. Vermeld hieronder of dat gebeurd is en hoe dat ging]
+Gedaan door: Het groepje werkte samen om deze takenlijst af te maken. laatste grootte aanpassingen werden gedaan door Marciano. Eloy & Sander hadden hiervoor een oud takenlijst gemaakt met de taken, maar i.v.m het niet goed neerzetten van issues heeft Marciano het overgezet naar de nieuwe takenlijst. Op de juiste manier. Wij wisten in het begin niet goed dat wij het fout deden maar nu hebben wij onze fouten verbeterd en dit betekend dat de takenlijst in orde is. 
 
 ## Actoren en rechten
 Gedaan door: Eloy[Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
