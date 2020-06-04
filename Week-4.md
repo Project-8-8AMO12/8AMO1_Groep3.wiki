@@ -1,4 +1,4 @@
-# Naam1
+# Eloy
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
@@ -6,7 +6,7 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam2 
+# Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
@@ -14,7 +14,7 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam3
+# Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
