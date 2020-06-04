@@ -26,7 +26,9 @@ Het team kan mij helpen met errors.
 
 # Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
+Beetje bij beetje besproken, via discord wat ieder persoon gaat doen. en uiteindelijk ermee gekomen dat we meer moeten oppakken.
 
 **Wat ga je vandaag doen?**
+
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
