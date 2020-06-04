@@ -13,9 +13,15 @@ Begin maken van de database voor de website
 # Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Niet veel, vind een daily stand up niet leuk en onzin. Je ziet elkaar toch niet. Waist of time.
+
 **Wat ga je vandaag doen?**
 
+Verder met de laravel applicatie
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Het team kan mij helpen met errors.
 
 
 # Marciano
