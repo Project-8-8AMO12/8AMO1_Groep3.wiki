@@ -5,9 +5,11 @@ N.v.t.
 
 **Wat ga je vandaag doen?**
 
-Begin maken van de database voor de website
+Begin maken van de database voor de website en alvast alle tabellen toevoegen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Hoe ik de database in github moet zetten. Mijn team kan mij helpen, want zij hebben meer verstand van github.
 
 
 # Sander
