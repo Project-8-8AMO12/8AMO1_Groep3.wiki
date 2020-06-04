@@ -1,5 +1,6 @@
 # Eloy
 **Wat heb je sinds de vorige stand-up gedaan?**
+N.v.t.
 
 **Wat ga je vandaag doen?**
 
