@@ -29,6 +29,8 @@ Het team kan mij helpen met errors.
 Beetje bij beetje besproken, via discord wat ieder persoon gaat doen. en uiteindelijk ermee gekomen dat we meer moeten oppakken.
 
 **Wat ga je vandaag doen?**
-
+Branche's maken en de master branch maken voor de website.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+denk het niet, maar als ik een probleem tegenkom heb ik altijd me team nog!
