@@ -5,7 +5,7 @@ Gedaan door: Het groepje, werkte samen om deze takenlijst af te maken. laatste g
 
 ## Actoren en rechten
 Gedaan door: Eloy [Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
-
+hoi
 ## Evaluatie Oefen-repository aanmaken
 Gedaan door: Sander
 Alles ging wel goed, hebben hebben geen cursus gebruikt omdat we daar geen tijd voor hebben gehad. We hebben wel het project op private gezet i.v.m personen die er misschien bij kunnen.
