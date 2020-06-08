@@ -27,13 +27,18 @@ Proberen het in de git te krijgen. En begin maken aan de inlog pagina
 Niet lukken met het pushen van de database
 
 
-## Naam3
+## Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Gediscussieerd over wat wij nou eigenlijk af moeten hebben, zodat wij samen kunnen inschatten wanneer wij ongv iets af hebben. Dat om de beurt met elkaar. 
 
 **Wat ga je vandaag doen?**
 
+Ik wil verder gaan met de issues die er klaar voor mij staan.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Niet echt, de team staat altijd klaar voor mij als ik hulp nodig heb
 
 # Donderdag
 
