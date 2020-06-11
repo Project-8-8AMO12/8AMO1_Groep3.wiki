@@ -42,7 +42,8 @@ Niet echt, de team staat altijd klaar voor mij als ik hulp nodig heb
 
 # Donderdag
 
-Sander
+## Sander
+
 Wat heb je sinds de vorige stand-up gedaan?
 
 Besproken dat ik verder ga met de Homepage.
@@ -55,14 +56,16 @@ Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
 Ik verwacht obstakels omdat ik nog niet zo goed weet hoe een homepage werkt binnen laravel.
 
-Naam2
+## Eloy
+
 Wat heb je sinds de vorige stand-up gedaan?
 
 Wat ga je vandaag doen?
 
 Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
-Marciano
+## Marciano
+
 Wat heb je sinds de vorige stand-up gedaan? samen met sander bekeken hoe ik de contact pagina in elkaar ga krijgen.
 
 Wat ga je vandaag doen? verder gaan met de contact pagina. Verwacht obstakels/problemen zie je? Kan het team je helpen? ik denk van wel, met laravel maar er zijn genoeg oplossingen ervoor.
