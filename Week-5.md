@@ -42,25 +42,27 @@ Niet echt, de team staat altijd klaar voor mij als ik hulp nodig heb
 
 # Donderdag
 
-## Naam1
-**Wat heb je sinds de vorige stand-up gedaan?**
+Sander
+Wat heb je sinds de vorige stand-up gedaan?
 
-**Wat ga je vandaag doen?**
+Besproken dat ik verder ga met de Homepage.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Wat ga je vandaag doen?
 
+Verder met de Homepage, hopelijk gaat het deze keer wel goed.
 
-## Naam2 
-**Wat heb je sinds de vorige stand-up gedaan?**
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
-**Wat ga je vandaag doen?**
+Ik verwacht obstakels omdat ik nog niet zo goed weet hoe een homepage werkt binnen laravel.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Naam2
+Wat heb je sinds de vorige stand-up gedaan?
 
+Wat ga je vandaag doen?
 
-## Naam3
-**Wat heb je sinds de vorige stand-up gedaan?**
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
-**Wat ga je vandaag doen?**
+Marciano
+Wat heb je sinds de vorige stand-up gedaan? samen met sander bekeken hoe ik de contact pagina in elkaar ga krijgen.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Wat ga je vandaag doen? verder gaan met de contact pagina. Verwacht obstakels/problemen zie je? Kan het team je helpen? ik denk van wel, met laravel maar er zijn genoeg oplossingen ervoor.
