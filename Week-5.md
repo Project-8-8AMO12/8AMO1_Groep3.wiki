@@ -60,9 +60,15 @@ Ik verwacht obstakels omdat ik nog niet zo goed weet hoe een homepage werkt binn
 
 Wat heb je sinds de vorige stand-up gedaan?
 
+Database gepusht in github
+
 Wat ga je vandaag doen?
 
+begin maken aan de inlog pagina voor admins en managers
+
 Verwacht obstakels/problemen zie je? Kan het team je helpen?
+
+Nee
 
 ## Marciano
 
