@@ -8,7 +8,7 @@ we tegen problemen aan met het uitwisselen van bestanden en het opstarten van de
 
 **Wat ga je vandaag doen?**
 
-Ik ga vandaag verder met het project zodat we de homepage hebben maar ik vind het een beetje lastig.
+Ik ga vandaag verder met het project zodat we de homepage hebben maar ik vind het een beetje lastig. Ik ga meer tutorials bekijken hoe het zit.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
