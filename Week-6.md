@@ -27,10 +27,14 @@ Verder werken aan de inlog pagina
 
 Ik zie tot nu toe niet echt obstakels/problemen
 
-## Naam3
+## Marciano
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Aan de contact pagina gewerkt, maar we kwamen bij een probleem bij het opstarten van de applicatie maar uiteindelijk was het toch opgelost.
 
 **Wat ga je vandaag doen?**
+Verder gaan met de contact pagina. 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik zie geen opkomende problemen maar zoja, kan ik vast bij me team terecht
+
