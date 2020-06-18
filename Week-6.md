@@ -52,5 +52,5 @@ De Homepage verder afmaken, snap er niet veel meer van door wat alles misgaat.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-Ik hoop dat mijn team mij later kan helpen.
+Ik hoop dat mijn team mij later kan helpen. Met de Homepage want ik ben bootstrap helemaal verleerd. 
 
