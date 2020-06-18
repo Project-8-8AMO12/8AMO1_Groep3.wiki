@@ -52,5 +52,20 @@ De Homepage verder afmaken, snap er niet veel meer van door wat alles misgaat.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-Ik hoop dat mijn team mij later kan helpen. Met de Homepage want ik ben bootstrap helemaal verleerd. 
+Ik hoop dat mijn team mij later kan helpen. Met de Homepage want ik ben bootstrap helemaal verleerd.
+
+## Eloy
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Aan de inlog pagina gewerkt
+
+**Wat ga je vandaag doen?**
+
+Weer verder werken aan de inlog pagina en Sander helpen met de homepage
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik zie geen obstakels
+
+
 
