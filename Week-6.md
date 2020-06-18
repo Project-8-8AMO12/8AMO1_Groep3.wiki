@@ -38,3 +38,19 @@ Verder gaan met de contact pagina.
 
 Ik zie geen opkomende problemen maar zoja, kan ik vast bij me team terecht
 
+
+# Donderdag
+
+## Sander
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Wij hebben een probleem met de wireframes dat we hebben gemaakt we moeten dus de Homepage realiseren.
+
+**Wat ga je vandaag doen?**
+
+De Homepage verder afmaken, snap er niet veel meer van door wat alles misgaat.
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik hoop dat mijn team mij later kan helpen.
+
