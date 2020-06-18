@@ -67,5 +67,15 @@ Weer verder werken aan de inlog pagina en Sander helpen met de homepage
 
 Ik zie geen obstakels
 
+## Marciano
+**Wat heb je sinds de vorige stand-up gedaan?**
+Verder gewerkt aan de contact page, en sander geholpen met het realiseren bij de homepage.
+
+**Wat ga je vandaag doen?**
+Verder gaan met de contact pagina. 
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik zelf zie geen problemen alleen dat de contact pagina op de homepage moet lijken dus, af en toe sander helpen met de homepage
 
 
