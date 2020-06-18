@@ -61,7 +61,7 @@ Aan de inlog pagina gewerkt
 
 **Wat ga je vandaag doen?**
 
-Weer verder werken aan de inlog pagina en Sander helpen met de homepage
+Weer verder werken aan de inlog pagina.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
