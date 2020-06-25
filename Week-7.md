@@ -28,7 +28,9 @@ Ik verwacht tot nu toe nog geen obstakels/problemen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Formulier gemaakt voor de contact pagina
 **Wat ga je vandaag doen?**
+formulier afronden en proberen connecten aan de database
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Een beetje, maar het valt op te lossen.
